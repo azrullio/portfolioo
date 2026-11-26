@@ -310,9 +310,11 @@
       },
       {
         id: 'figma-retail', title: 'Retail Inventory Management System', kind: 'Desain UI · Prototipe',
-        tools: ['Figma Make'],
+        tools: ['Figma Make'], layout: 'screens',
         text: 'Prototipe antarmuka sistem manajemen inventaris retail yang dibuat di Figma Make. Buka di Figma untuk melihat dan mencoba prototipenya.',
-        shots: [],
+        shots: [
+          { src: 'assets/desain/retail-inventory-ilustrasi.webp', caption: 'Ilustrasi sampul proyek, bukan tangkapan layar prototipe. Tampilan aslinya bisa dibuka lewat tombol "Buka di Figma".' },
+        ],
         link: 'https://www.figma.com/make/ogoSWui23mafxlt81Gk6tq/Retail-Inventory-Management-System--Community-',
         linkLabel: 'Buka di Figma',
       },

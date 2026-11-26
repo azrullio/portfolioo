@@ -187,7 +187,7 @@
                 <p>{{ ds.text }}</p>
                 <ul v-if="ds.points"><li v-for="pt in ds.points" :key="pt">{{ pt }}</li></ul>
                 <div class="card-links">
-                  <button v-if="ds.shots.length" type="button" class="btn ghost sm" @click="openGallery(ds.shots, 0, ds.title)">Lihat semua ({{ ds.shots.length }})</button>
+                  <button v-if="ds.shots.length" type="button" class="btn ghost sm" @click="openGallery(ds.shots, 0, ds.title)">{{ ds.shots.length > 1 ? 'Lihat semua (' + ds.shots.length + ')' : 'Lihat gambar' }}</button>
                   <a v-if="ds.link" :href="ds.link" target="_blank" rel="noopener" class="btn primary sm">{{ ds.linkLabel || 'Buka' }} ↗</a>
                 </div>
               </div>
